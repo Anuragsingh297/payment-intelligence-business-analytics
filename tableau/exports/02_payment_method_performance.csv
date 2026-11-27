@@ -1,0 +1,7 @@
+payment_method,total_txns,volume_share_pct,successful_tpv,avg_order_value,success_rate_pct,avg_latency_ms
+Credit Card,6357,25.43,923618.87,161.75,89.82,1243.1
+UPI,8996,35.98,675244.69,80.78,92.92,475.2
+Debit Card,3716,14.86,350844.87,108.35,87.14,1421.4
+NetBanking,2480,9.92,319042.17,157.24,81.81,2014.8
+BNPL,1157,4.63,182320.48,176.33,89.37,1039.1
+Wallet,2294,9.18,140369.14,65.08,94.03,731.8

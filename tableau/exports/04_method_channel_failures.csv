@@ -1,0 +1,19 @@
+payment_method,channel,total_txns,failed_txns,failure_rate_pct,failed_value_usd
+NetBanking,Web Checkout,805,156,19.38,21674.74
+NetBanking,Mobile App,1387,232,16.73,37502.82
+Debit Card,Web Checkout,1099,129,11.74,15439.46
+NetBanking,POS Terminal,288,30,10.42,4472.03
+Debit Card,POS Terminal,437,43,9.84,3212.63
+Debit Card,Mobile App,2180,206,9.45,21094.66
+Credit Card,Web Checkout,1888,165,8.74,27159.16
+BNPL,Mobile App,672,58,8.63,10242.02
+BNPL,POS Terminal,131,10,7.63,1085.67
+Credit Card,Mobile App,3671,280,7.63,42125.41
+BNPL,Web Checkout,354,26,7.34,3686.98
+Credit Card,POS Terminal,798,47,5.89,6718.63
+UPI,POS Terminal,1127,61,5.41,5185.94
+UPI,Web Checkout,2673,141,5.27,10775.74
+UPI,Mobile App,5196,250,4.81,20894.74
+Wallet,Web Checkout,723,34,4.7,1925.01
+Wallet,Mobile App,1285,41,3.19,2159.02
+Wallet,POS Terminal,286,9,3.15,292.39

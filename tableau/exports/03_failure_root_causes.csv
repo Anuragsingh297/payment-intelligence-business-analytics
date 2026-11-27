@@ -1,0 +1,6 @@
+failure_reason,failed_txns,share_of_failures_pct,revenue_at_risk_usd,avg_latency_ms
+Gateway Timeout,579,30.19,72193.13,4581.3
+Insufficient Funds,500,26.07,63761.95,1144.2
+Bank Decline,391,20.39,47710.37,1127.7
+OTP/3DS Timeout,312,16.27,34837.82,1132.1
+Fraud Block,136,7.09,17143.78,1184.2

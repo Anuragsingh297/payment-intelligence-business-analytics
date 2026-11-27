@@ -1,0 +1,11 @@
+{
+  "total_transactions": 25000,
+  "unique_customers": 3266,
+  "total_payment_value_usd": 2591440.22,
+  "overall_success_rate_pct": 90.11,
+  "overall_failure_rate_pct": 7.67,
+  "revenue_lost_to_failures_usd": 235647.05,
+  "avg_ticket_size_usd": 115.04,
+  "top_payment_method_by_tpv": "Credit Card",
+  "top_failure_reason": "Gateway Timeout"
+}

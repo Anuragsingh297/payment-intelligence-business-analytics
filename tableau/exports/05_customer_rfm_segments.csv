@@ -1,0 +1,6 @@
+customer_segment,customer_count,customer_share_pct,segment_tpv_usd,revenue_share_pct,avg_txns_per_customer,avg_ticket_usd,avg_recency_days
+Champions,990,30.77,1886194.91,72.79,16.13,125.57,20.3
+Loyal Regulars,584,18.15,342551.84,13.22,5.6,103.33,78.8
+Dormant / Low Engagement,986,30.65,133713.38,5.16,1.83,79.59,162.3
+Promising New,462,14.36,116242.66,4.49,2.25,113.34,27.0
+At-Risk High Value,195,6.06,112737.43,4.35,2.31,287.91,143.8
